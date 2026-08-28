@@ -1,6 +1,7 @@
 colorama
-openai 
-anthropic
+openai
+requests
+python-dotenv
 json5
 regex
 networkx
